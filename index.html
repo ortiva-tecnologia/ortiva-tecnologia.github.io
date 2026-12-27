@@ -66,19 +66,38 @@ a{color:#1F4E8C}a:hover{color:#15181C}
     <p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #1F4E8C">01 — Informativo em vídeo</p>
     <h2 style="margin: 0 0 14px; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 40px; line-height: 1.12; color: #15181C">A reforma tributária, um passo por vez</h2>
     <p style="margin: 0 0 56px; max-width: 640px; color: #4E5560">Informativos curtos e diretos sobre o que muda na rotina fiscal, sempre com a data e a fonte da informação, porque a reforma muda rápido.</p>
-    <div style="display: flex; flex-wrap: wrap; gap: 24px">
-      <article style="flex: 1 1 300px; max-width: 360px; display: flex; flex-direction: column; gap: 14px; padding: 18px 18px 26px; border-radius: 12px; border: 1px solid #E2E5EA; background: #FFFFFF">
-        <video controls playsinline preload="none" poster="reforma-o-que-mudou.jpg" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 8px; background: #E9EBEF; display: block" aria-label="O que mudou com o adiamento, em 7 pontos">
-          <source src="reforma-o-que-mudou.mp4" type="video/mp4">
-          Seu navegador não reproduz vídeo. <a href="reforma-o-que-mudou.mp4">Baixe o vídeo</a>.
-        </video>
-        <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #1F4E8C">Reforma tributária</span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.3; color: #15181C">O que mudou com o adiamento, em 7 pontos</h3>
-        <p style="margin: 0; color: #4E5560; font-size: 16px">Nova data, os impostos que saem e entram, cesta básica, substituição tributária e a transição até 2033.</p>
-        <span style="margin-top: auto; font-size: 14px; font-weight: 500; color: #6B727C">79 segundos · informação de 27/12/2026</span>
-      </article>
+    <video id="vid-reforma" controls playsinline preload="metadata" poster="reforma-o-que-mudou-16x9.jpg" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; background: #E9EBEF; display: block; border: 1px solid #DDE0E5" aria-label="O que mudou com o adiamento da reforma tributária, em 7 pontos">
+      <source src="reforma-o-que-mudou-16x9.mp4" type="video/mp4">
+      Seu navegador não reproduz vídeo. <a href="reforma-o-que-mudou-16x9.mp4">Baixe o vídeo</a>.
+    </video>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; margin: 26px 0 18px">
+      <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 26px; line-height: 1.25; color: #15181C">O que mudou com o adiamento, em 7 pontos</h3>
+      <span style="font-size: 14px; color: #6B727C">79 segundos · informação de 27/12/2026 · Fonte: Receita Federal/CGIBS, STF e LC 214/2025</span>
     </div>
-    <p style="margin: 40px 0 0; max-width: 720px; font-size: 14px; color: #6B727C">Conteúdo informativo, com base nas fontes oficiais citadas em cada vídeo. Não substitui a orientação do contador da sua empresa.</p>
+    <p style="margin: 0 0 14px; font-size: 15px; color: #4E5560">Clique num tema para ir direto àquele trecho:</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px">
+        <button type="button" data-t="0" style="display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border: 1px solid #E2E5EA; border-radius: 10px; background: #F6F7F9; font: inherit; font-size: 15px; color: #15181C; text-align: left; cursor: pointer"><span style="font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; color: #1F4E8C">0:00</span><span>Abertura</span></button>
+        <button type="button" data-t="5" style="display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border: 1px solid #E2E5EA; border-radius: 10px; background: #F6F7F9; font: inherit; font-size: 15px; color: #15181C; text-align: left; cursor: pointer"><span style="font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; color: #1F4E8C">0:05</span><span>Nova data</span></button>
+        <button type="button" data-t="14" style="display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border: 1px solid #E2E5EA; border-radius: 10px; background: #F6F7F9; font: inherit; font-size: 15px; color: #15181C; text-align: left; cursor: pointer"><span style="font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; color: #1F4E8C">0:14</span><span>Janeiro e fevereiro</span></button>
+        <button type="button" data-t="26" style="display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border: 1px solid #E2E5EA; border-radius: 10px; background: #F6F7F9; font: inherit; font-size: 15px; color: #15181C; text-align: left; cursor: pointer"><span style="font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; color: #1F4E8C">0:26</span><span>Cinco tributos por dois</span></button>
+        <button type="button" data-t="38" style="display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border: 1px solid #E2E5EA; border-radius: 10px; background: #F6F7F9; font: inherit; font-size: 15px; color: #15181C; text-align: left; cursor: pointer"><span style="font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; color: #1F4E8C">0:38</span><span>Cesta básica</span></button>
+        <button type="button" data-t="47" style="display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border: 1px solid #E2E5EA; border-radius: 10px; background: #F6F7F9; font: inherit; font-size: 15px; color: #15181C; text-align: left; cursor: pointer"><span style="font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; color: #1F4E8C">0:47</span><span>Substituição tributária</span></button>
+        <button type="button" data-t="58" style="display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border: 1px solid #E2E5EA; border-radius: 10px; background: #F6F7F9; font: inherit; font-size: 15px; color: #15181C; text-align: left; cursor: pointer"><span style="font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; color: #1F4E8C">0:58</span><span>A transição até 2033</span></button>
+        <button type="button" data-t="70" style="display: flex; gap: 12px; align-items: baseline; padding: 14px 16px; border: 1px solid #E2E5EA; border-radius: 10px; background: #F6F7F9; font: inherit; font-size: 15px; color: #15181C; text-align: left; cursor: pointer"><span style="font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; color: #1F4E8C">1:10</span><span>Não foi cancelada</span></button>
+    </div>
+    <script>
+      (function () {
+        var v = document.getElementById('vid-reforma');
+        if (!v) return;
+        document.querySelectorAll('#videos [data-t]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            try { v.currentTime = Number(b.getAttribute('data-t')); v.play(); } catch (e) {}
+            if (window.innerWidth < 900) v.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        });
+      })();
+    </script>
+    <p style="margin: 40px 0 0; max-width: 720px; font-size: 14px; color: #6B727C">Conteúdo informativo, com base nas fontes oficiais citadas no vídeo. Não substitui a orientação do contador da sua empresa.</p>
   </div>
 </section>
 
